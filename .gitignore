@@ -1,8 +1,3 @@
-/.idea/inspectionProfiles/Project_Default.xml
-/.idea/compiler.xml
-/.idea/encodings.xml
-/.idea/jarRepositories.xml
-/.idea/misc.xml
-/.idea/uiDesigner.xml
-/.idea/vcs.xml
-/.idea/workspace.xml
+/.idea
+/logs
+/AdrianMQ-broker/target
